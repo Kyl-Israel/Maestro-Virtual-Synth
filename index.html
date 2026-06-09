@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maestro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Maestro: Virtual Music Synthesizer</h1>
+
+  <div class="controls">
+  <label for="instrumentSelect">Style:</label>
+
+  <select id="instrumentSelect">
+    <option value="default">Default Synth</option>
+    <option value="soft">Bass Synth</option>
+    <option value="organ">Old Nintendo</option>
+    <option value="bell">Church</option>
+    <option value="stylophone">Punk Synth</option>
+  </select>
+</div>
+
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

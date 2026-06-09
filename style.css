@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+video {
+  display: none;
+}
+
+canvas {
+  margin-top: 20px;
+  border: 2px solid white;
+  width: 900px;
+  max-width: 95vw;
+}
+
+.controls {
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.controls label {
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+.controls select {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid white;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
